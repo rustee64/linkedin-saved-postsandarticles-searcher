@@ -35,3 +35,7 @@ Since this is a personal tool and not on the Chrome/Firefox store, you need to i
 
 ## Disclaimer
 This is an unofficial tool for personal use. It is not affiliated with LinkedIn.
+
+## License
+This project is licensed under the [GNU GPLv3 License](LICENSE). 
+You are free to use, modify, and distribute this software, but any modifications must also be open-source.
