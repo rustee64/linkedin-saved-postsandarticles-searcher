@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "My LinkedIn Indexer (Personal)",
+  "version": "6.0",
+  "description": "Personal tool to auto-scroll and index saved posts.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://www.linkedin.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icon.png"
+    }
+  },
+  "icons": {
+    "48": "icon.png"
+  }
+}
